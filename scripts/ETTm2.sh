@@ -13,7 +13,6 @@ d_ff=32
 batch_size=2048
 train_epochs=20
 patience=5
-begin_order=1
 
 for pred_len in 96
 do
@@ -43,5 +42,4 @@ do
     --learning_rate $learning_rate \
     --down_sampling_layers $down_sampling_layers \
     --down_sampling_window $down_sampling_window\
-    --begin_order $begin_order
 done
