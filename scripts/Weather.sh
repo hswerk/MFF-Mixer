@@ -14,7 +14,6 @@ d_ff=32
 batch_size=1024
 train_epochs=10
 patience=5
-begin_order=1
 
 for pred_len in 96 192
 do
@@ -47,7 +46,6 @@ do
     --down_sampling_layers $down_sampling_layers \
     --down_sampling_window $down_sampling_window \
     --down_sampling_method $down_sampling_method \
-    --begin_order $begin_order
 done
 
 for pred_len in 336 720
@@ -82,5 +80,4 @@ do
     --down_sampling_layers $down_sampling_layers \
     --down_sampling_window $down_sampling_window \
     --down_sampling_method $down_sampling_method \
-    --begin_order $begin_order
 done
