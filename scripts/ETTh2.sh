@@ -13,7 +13,6 @@ d_ff=32
 batch_size=512
 train_epochs=10
 patience=20
-begin_order=0
 
 for pred_len in 96 192 336 720
 do
@@ -43,5 +42,4 @@ do
     --down_sampling_method $down_sampling_method \
     --begin_order $begin_order\
     --train_epochs $train_epochs\
-    --patience $patience
 done
