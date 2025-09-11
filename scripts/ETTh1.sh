@@ -14,7 +14,6 @@ d_ff=32
 batch_size=1024
 train_epochs=20
 patience=10
-begin_order=0
 
 for pred_len in 96
 do
@@ -46,7 +45,6 @@ do
     --down_sampling_window $down_sampling_window \
     --down_sampling_method $down_sampling_method \
     --len_ratio $len_ratio \
-    --begin_order $begin_order
 done
 
 for pred_len in 192
@@ -79,7 +77,6 @@ do
     --down_sampling_window $down_sampling_window \
     --down_sampling_method $down_sampling_method \
     --len_ratio 1 \
-    --begin_order $begin_order
 done
 
 python -u run.py \
@@ -110,7 +107,6 @@ python -u run.py \
   --down_sampling_window $down_sampling_window \
   --down_sampling_method $down_sampling_method \
   --len_ratio $len_ratio \
-  --begin_order $begin_order
 
 python -u run.py \
   --task_name long_term_forecast \
@@ -140,4 +136,3 @@ python -u run.py \
   --down_sampling_window $down_sampling_window \
   --down_sampling_method $down_sampling_method \
   --len_ratio $len_ratio \
-  --begin_order $begin_order
